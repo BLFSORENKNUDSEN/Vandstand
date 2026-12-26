@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-25T20:49:11Z",
+  "generated": "2026-12-26T01:34:09Z",
   "source": "DMI DKSS combined dkss_idw + dkss_nsbs via Forecast Data STAC API",
   "collection": "dkss_combined",
   "modelRuns": {
-    "dkss_idw": "2026-12-25T12:00:00Z",
-    "dkss_nsbs": "2026-12-25T12:00:00Z"
+    "dkss_idw": "2026-12-25T18:00:00Z",
+    "dkss_nsbs": "2026-12-25T18:00:00Z"
   },
   "priority": [
     "dkss_idw",
@@ -36,7 +36,7 @@
       "Ni": 414,
       "Nj": 348,
       "bitmapPresent": true,
-      "bitmapMaskedCells": 110037
+      "bitmapMaskedCells": 110035
     }
   },
   "parameter": {
@@ -50,7 +50,7 @@
   "highWaterAlert": {
     "thresholdCm": 75.0,
     "active": true,
-    "peakCm": 305.2,
+    "peakCm": 312.8,
     "peakTime": "2026-12-28T03:00:00Z"
   },
   "localForecasts": [
@@ -62,376 +62,376 @@
       "thresholdCm": 75.0,
       "series": [
         {
-          "time": "2026-12-25T21:00:00Z",
-          "waterLevelCm": -13.3,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-25T22:00:00Z",
-          "waterLevelCm": -8.2,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-25T23:00:00Z",
-          "waterLevelCm": -0.3,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-26T00:00:00Z",
-          "waterLevelCm": 9.7,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-26T01:00:00Z",
-          "waterLevelCm": 17.1,
-          "source": "dkss_idw"
-        },
-        {
           "time": "2026-12-26T02:00:00Z",
-          "waterLevelCm": 21.6,
+          "waterLevelCm": 22.0,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T03:00:00Z",
-          "waterLevelCm": 25.9,
+          "waterLevelCm": 26.5,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T04:00:00Z",
-          "waterLevelCm": 23.4,
+          "waterLevelCm": 24.8,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T05:00:00Z",
-          "waterLevelCm": 17.2,
+          "waterLevelCm": 17.9,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T06:00:00Z",
-          "waterLevelCm": 8.2,
+          "waterLevelCm": 7.8,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T07:00:00Z",
-          "waterLevelCm": -1.7,
+          "waterLevelCm": -2.9,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T08:00:00Z",
-          "waterLevelCm": -9.6,
+          "waterLevelCm": -11.3,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T09:00:00Z",
-          "waterLevelCm": -10.6,
+          "waterLevelCm": -12.2,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T10:00:00Z",
-          "waterLevelCm": -6.4,
+          "waterLevelCm": -8.1,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T11:00:00Z",
-          "waterLevelCm": -0.3,
+          "waterLevelCm": -1.3,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T12:00:00Z",
-          "waterLevelCm": 8.0,
+          "waterLevelCm": 7.0,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T13:00:00Z",
-          "waterLevelCm": 17.2,
+          "waterLevelCm": 15.3,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T14:00:00Z",
-          "waterLevelCm": 19.5,
+          "waterLevelCm": 18.2,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T15:00:00Z",
-          "waterLevelCm": 16.0,
+          "waterLevelCm": 15.2,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T16:00:00Z",
-          "waterLevelCm": 10.6,
+          "waterLevelCm": 10.1,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T17:00:00Z",
-          "waterLevelCm": 3.1,
+          "waterLevelCm": 4.4,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T18:00:00Z",
-          "waterLevelCm": -2.2,
+          "waterLevelCm": -1.2,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T19:00:00Z",
-          "waterLevelCm": -7.0,
+          "waterLevelCm": -6.1,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T20:00:00Z",
-          "waterLevelCm": -9.9,
+          "waterLevelCm": -8.5,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T21:00:00Z",
-          "waterLevelCm": -7.8,
+          "waterLevelCm": -6.4,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T22:00:00Z",
-          "waterLevelCm": -2.3,
+          "waterLevelCm": -3.1,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-26T23:00:00Z",
-          "waterLevelCm": 3.7,
+          "waterLevelCm": 1.9,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T00:00:00Z",
-          "waterLevelCm": 11.3,
+          "waterLevelCm": 9.4,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T01:00:00Z",
-          "waterLevelCm": 16.2,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T02:00:00Z",
-          "waterLevelCm": 19.9,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T03:00:00Z",
-          "waterLevelCm": 20.0,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T04:00:00Z",
-          "waterLevelCm": 16.6,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T05:00:00Z",
           "waterLevelCm": 12.6,
           "source": "dkss_idw"
         },
         {
+          "time": "2026-12-27T02:00:00Z",
+          "waterLevelCm": 15.8,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T03:00:00Z",
+          "waterLevelCm": 17.5,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T04:00:00Z",
+          "waterLevelCm": 19.0,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T05:00:00Z",
+          "waterLevelCm": 20.0,
+          "source": "dkss_idw"
+        },
+        {
           "time": "2026-12-27T06:00:00Z",
-          "waterLevelCm": 8.0,
+          "waterLevelCm": 16.8,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T07:00:00Z",
-          "waterLevelCm": 3.8,
+          "waterLevelCm": 5.9,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T08:00:00Z",
-          "waterLevelCm": -5.0,
+          "waterLevelCm": -8.3,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T09:00:00Z",
-          "waterLevelCm": -14.3,
+          "waterLevelCm": -19.3,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T10:00:00Z",
-          "waterLevelCm": -17.9,
+          "waterLevelCm": -22.4,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T11:00:00Z",
-          "waterLevelCm": -14.3,
+          "waterLevelCm": -18.1,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T12:00:00Z",
-          "waterLevelCm": -8.4,
+          "waterLevelCm": -12.0,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-27T13:00:00Z",
-          "waterLevelCm": -2.3,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T14:00:00Z",
-          "waterLevelCm": 6.4,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T15:00:00Z",
-          "waterLevelCm": 12.3,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T16:00:00Z",
-          "waterLevelCm": 13.6,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T17:00:00Z",
-          "waterLevelCm": 11.5,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T18:00:00Z",
-          "waterLevelCm": 6.0,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T19:00:00Z",
-          "waterLevelCm": -0.9,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T20:00:00Z",
-          "waterLevelCm": -7.9,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T21:00:00Z",
-          "waterLevelCm": -11.7,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T22:00:00Z",
-          "waterLevelCm": -10.4,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-27T23:00:00Z",
-          "waterLevelCm": -4.6,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T00:00:00Z",
-          "waterLevelCm": 1.6,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T01:00:00Z",
-          "waterLevelCm": 7.3,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T02:00:00Z",
-          "waterLevelCm": 13.4,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T03:00:00Z",
-          "waterLevelCm": 19.1,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T04:00:00Z",
-          "waterLevelCm": 20.6,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T05:00:00Z",
-          "waterLevelCm": 17.6,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T06:00:00Z",
-          "waterLevelCm": 12.4,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T07:00:00Z",
-          "waterLevelCm": 7.4,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T08:00:00Z",
-          "waterLevelCm": 2.9,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T09:00:00Z",
-          "waterLevelCm": -1.4,
-          "source": "dkss_idw"
-        },
-        {
-          "time": "2026-12-28T10:00:00Z",
           "waterLevelCm": -3.8,
           "source": "dkss_idw"
         },
         {
-          "time": "2026-12-28T11:00:00Z",
-          "waterLevelCm": -3.4,
+          "time": "2026-12-27T14:00:00Z",
+          "waterLevelCm": 5.3,
           "source": "dkss_idw"
         },
         {
-          "time": "2026-12-28T12:00:00Z",
-          "waterLevelCm": -0.4,
+          "time": "2026-12-27T15:00:00Z",
+          "waterLevelCm": 10.4,
           "source": "dkss_idw"
         },
         {
-          "time": "2026-12-28T13:00:00Z",
+          "time": "2026-12-27T16:00:00Z",
+          "waterLevelCm": 9.5,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T17:00:00Z",
           "waterLevelCm": 4.8,
           "source": "dkss_idw"
         },
         {
+          "time": "2026-12-27T18:00:00Z",
+          "waterLevelCm": -2.1,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T19:00:00Z",
+          "waterLevelCm": -7.7,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T20:00:00Z",
+          "waterLevelCm": -10.8,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T21:00:00Z",
+          "waterLevelCm": -11.9,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T22:00:00Z",
+          "waterLevelCm": -10.7,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-27T23:00:00Z",
+          "waterLevelCm": -4.5,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T00:00:00Z",
+          "waterLevelCm": 2.1,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T01:00:00Z",
+          "waterLevelCm": 6.7,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T02:00:00Z",
+          "waterLevelCm": 13.0,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T03:00:00Z",
+          "waterLevelCm": 17.9,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T04:00:00Z",
+          "waterLevelCm": 20.3,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T05:00:00Z",
+          "waterLevelCm": 21.5,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T06:00:00Z",
+          "waterLevelCm": 20.3,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T07:00:00Z",
+          "waterLevelCm": 14.6,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T08:00:00Z",
+          "waterLevelCm": 7.5,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T09:00:00Z",
+          "waterLevelCm": 2.5,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T10:00:00Z",
+          "waterLevelCm": 0.9,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T11:00:00Z",
+          "waterLevelCm": 2.7,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T12:00:00Z",
+          "waterLevelCm": 7.0,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T13:00:00Z",
+          "waterLevelCm": 13.4,
+          "source": "dkss_idw"
+        },
+        {
           "time": "2026-12-28T14:00:00Z",
-          "waterLevelCm": 12.5,
+          "waterLevelCm": 20.5,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-28T15:00:00Z",
-          "waterLevelCm": 21.2,
+          "waterLevelCm": 26.3,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-28T16:00:00Z",
-          "waterLevelCm": 28.9,
+          "waterLevelCm": 31.5,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-28T17:00:00Z",
-          "waterLevelCm": 34.0,
+          "waterLevelCm": 36.6,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-28T18:00:00Z",
-          "waterLevelCm": 36.3,
+          "waterLevelCm": 40.9,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-28T19:00:00Z",
-          "waterLevelCm": 35.4,
+          "waterLevelCm": 42.5,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-28T20:00:00Z",
-          "waterLevelCm": 32.0,
+          "waterLevelCm": 39.6,
           "source": "dkss_idw"
         },
         {
           "time": "2026-12-28T21:00:00Z",
-          "waterLevelCm": 27.1,
+          "waterLevelCm": 33.3,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T22:00:00Z",
+          "waterLevelCm": 26.2,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-28T23:00:00Z",
+          "waterLevelCm": 21.8,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-29T00:00:00Z",
+          "waterLevelCm": 21.8,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-29T01:00:00Z",
+          "waterLevelCm": 25.9,
+          "source": "dkss_idw"
+        },
+        {
+          "time": "2026-12-29T02:00:00Z",
+          "waterLevelCm": 33.3,
           "source": "dkss_idw"
         }
       ],
       "alert": {
         "thresholdCm": 75.0,
         "active": false,
-        "peakCm": 36.3,
-        "peakTime": "2026-12-28T18:00:00Z"
+        "peakCm": 42.5,
+        "peakTime": "2026-12-28T19:00:00Z"
       }
     }
   ],
@@ -617,660 +617,660 @@
   "frames": [
     {
       "index": 0,
-      "time": "2026-12-25T21:00:00Z",
+      "time": "2026-12-26T02:00:00Z",
       "directory": "000",
       "tileTemplate": "000/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 35.4
+      "maxWaterLevelCm": 225.1
     },
     {
       "index": 1,
-      "time": "2026-12-25T22:00:00Z",
+      "time": "2026-12-26T03:00:00Z",
       "directory": "001",
       "tileTemplate": "001/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 35.8
+      "maxWaterLevelCm": 205.1
     },
     {
       "index": 2,
-      "time": "2026-12-25T23:00:00Z",
+      "time": "2026-12-26T04:00:00Z",
       "directory": "002",
       "tileTemplate": "002/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 37.6
+      "maxWaterLevelCm": 178.0
     },
     {
       "index": 3,
-      "time": "2026-12-26T00:00:00Z",
+      "time": "2026-12-26T05:00:00Z",
       "directory": "003",
       "tileTemplate": "003/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 120.4
+      "maxWaterLevelCm": 132.7
     },
     {
       "index": 4,
-      "time": "2026-12-26T01:00:00Z",
+      "time": "2026-12-26T06:00:00Z",
       "directory": "004",
       "tileTemplate": "004/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 186.7
+      "maxWaterLevelCm": 99.6
     },
     {
       "index": 5,
-      "time": "2026-12-26T02:00:00Z",
+      "time": "2026-12-26T07:00:00Z",
       "directory": "005",
       "tileTemplate": "005/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 221.9
+      "maxWaterLevelCm": 69.7
     },
     {
       "index": 6,
-      "time": "2026-12-26T03:00:00Z",
+      "time": "2026-12-26T08:00:00Z",
       "directory": "006",
       "tileTemplate": "006/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 203.1
+      "maxWaterLevelCm": 42.9
     },
     {
       "index": 7,
-      "time": "2026-12-26T04:00:00Z",
+      "time": "2026-12-26T09:00:00Z",
       "directory": "007",
       "tileTemplate": "007/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 176.6
+      "maxWaterLevelCm": 39.3
     },
     {
       "index": 8,
-      "time": "2026-12-26T05:00:00Z",
+      "time": "2026-12-26T10:00:00Z",
       "directory": "008",
       "tileTemplate": "008/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 131.5
+      "maxWaterLevelCm": 36.9
     },
     {
       "index": 9,
-      "time": "2026-12-26T06:00:00Z",
+      "time": "2026-12-26T11:00:00Z",
       "directory": "009",
       "tileTemplate": "009/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 98.0
+      "maxWaterLevelCm": 36.1
     },
     {
       "index": 10,
-      "time": "2026-12-26T07:00:00Z",
+      "time": "2026-12-26T12:00:00Z",
       "directory": "010",
       "tileTemplate": "010/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 68.6
+      "maxWaterLevelCm": 47.2
     },
     {
       "index": 11,
-      "time": "2026-12-26T08:00:00Z",
+      "time": "2026-12-26T13:00:00Z",
       "directory": "011",
       "tileTemplate": "011/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 41.9
+      "maxWaterLevelCm": 121.3
     },
     {
       "index": 12,
-      "time": "2026-12-26T09:00:00Z",
+      "time": "2026-12-26T14:00:00Z",
       "directory": "012",
       "tileTemplate": "012/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 39.8
+      "maxWaterLevelCm": 175.0
     },
     {
       "index": 13,
-      "time": "2026-12-26T10:00:00Z",
+      "time": "2026-12-26T15:00:00Z",
       "directory": "013",
       "tileTemplate": "013/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 38.1
+      "maxWaterLevelCm": 192.1
     },
     {
       "index": 14,
-      "time": "2026-12-26T11:00:00Z",
+      "time": "2026-12-26T16:00:00Z",
       "directory": "014",
       "tileTemplate": "014/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 36.3
+      "maxWaterLevelCm": 165.1
     },
     {
       "index": 15,
-      "time": "2026-12-26T12:00:00Z",
+      "time": "2026-12-26T17:00:00Z",
       "directory": "015",
       "tileTemplate": "015/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 51.2
+      "maxWaterLevelCm": 142.5
     },
     {
       "index": 16,
-      "time": "2026-12-26T13:00:00Z",
+      "time": "2026-12-26T18:00:00Z",
       "directory": "016",
       "tileTemplate": "016/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 125.1
+      "maxWaterLevelCm": 103.0
     },
     {
       "index": 17,
-      "time": "2026-12-26T14:00:00Z",
+      "time": "2026-12-26T19:00:00Z",
       "directory": "017",
       "tileTemplate": "017/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 178.4
+      "maxWaterLevelCm": 74.0
     },
     {
       "index": 18,
-      "time": "2026-12-26T15:00:00Z",
+      "time": "2026-12-26T20:00:00Z",
       "directory": "018",
       "tileTemplate": "018/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 193.4
+      "maxWaterLevelCm": 53.3
     },
     {
       "index": 19,
-      "time": "2026-12-26T16:00:00Z",
+      "time": "2026-12-26T21:00:00Z",
       "directory": "019",
       "tileTemplate": "019/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 166.3
+      "maxWaterLevelCm": 48.3
     },
     {
       "index": 20,
-      "time": "2026-12-26T17:00:00Z",
+      "time": "2026-12-26T22:00:00Z",
       "directory": "020",
       "tileTemplate": "020/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 141.8
+      "maxWaterLevelCm": 46.7
     },
     {
       "index": 21,
-      "time": "2026-12-26T18:00:00Z",
+      "time": "2026-12-26T23:00:00Z",
       "directory": "021",
       "tileTemplate": "021/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 102.6
+      "maxWaterLevelCm": 46.5
     },
     {
       "index": 22,
-      "time": "2026-12-26T19:00:00Z",
+      "time": "2026-12-27T00:00:00Z",
       "directory": "022",
       "tileTemplate": "022/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 73.7
+      "maxWaterLevelCm": 77.8
     },
     {
       "index": 23,
-      "time": "2026-12-26T20:00:00Z",
+      "time": "2026-12-27T01:00:00Z",
       "directory": "023",
       "tileTemplate": "023/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 51.1
+      "maxWaterLevelCm": 161.1
     },
     {
       "index": 24,
-      "time": "2026-12-26T21:00:00Z",
+      "time": "2026-12-27T02:00:00Z",
       "directory": "024",
       "tileTemplate": "024/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 47.1
+      "maxWaterLevelCm": 233.7
     },
     {
       "index": 25,
-      "time": "2026-12-26T22:00:00Z",
+      "time": "2026-12-27T03:00:00Z",
       "directory": "025",
       "tileTemplate": "025/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 48.9
+      "maxWaterLevelCm": 263.6
     },
     {
       "index": 26,
-      "time": "2026-12-26T23:00:00Z",
+      "time": "2026-12-27T04:00:00Z",
       "directory": "026",
       "tileTemplate": "026/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 48.1
+      "maxWaterLevelCm": 233.1
     },
     {
       "index": 27,
-      "time": "2026-12-27T00:00:00Z",
+      "time": "2026-12-27T05:00:00Z",
       "directory": "027",
       "tileTemplate": "027/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 74.2
+      "maxWaterLevelCm": 200.2
     },
     {
       "index": 28,
-      "time": "2026-12-27T01:00:00Z",
+      "time": "2026-12-27T06:00:00Z",
       "directory": "028",
       "tileTemplate": "028/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 156.1
+      "maxWaterLevelCm": 155.9
     },
     {
       "index": 29,
-      "time": "2026-12-27T02:00:00Z",
+      "time": "2026-12-27T07:00:00Z",
       "directory": "029",
       "tileTemplate": "029/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 227.0
+      "maxWaterLevelCm": 122.3
     },
     {
       "index": 30,
-      "time": "2026-12-27T03:00:00Z",
+      "time": "2026-12-27T08:00:00Z",
       "directory": "030",
       "tileTemplate": "030/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 263.7
+      "maxWaterLevelCm": 91.0
     },
     {
       "index": 31,
-      "time": "2026-12-27T04:00:00Z",
+      "time": "2026-12-27T09:00:00Z",
       "directory": "031",
       "tileTemplate": "031/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 236.8
+      "maxWaterLevelCm": 65.5
     },
     {
       "index": 32,
-      "time": "2026-12-27T05:00:00Z",
+      "time": "2026-12-27T10:00:00Z",
       "directory": "032",
       "tileTemplate": "032/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 201.5
+      "maxWaterLevelCm": 54.5
     },
     {
       "index": 33,
-      "time": "2026-12-27T06:00:00Z",
+      "time": "2026-12-27T11:00:00Z",
       "directory": "033",
       "tileTemplate": "033/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 154.8
+      "maxWaterLevelCm": 53.9
     },
     {
       "index": 34,
-      "time": "2026-12-27T07:00:00Z",
+      "time": "2026-12-27T12:00:00Z",
       "directory": "034",
       "tileTemplate": "034/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 120.6
+      "maxWaterLevelCm": 55.2
     },
     {
       "index": 35,
-      "time": "2026-12-27T08:00:00Z",
+      "time": "2026-12-27T13:00:00Z",
       "directory": "035",
       "tileTemplate": "035/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 88.9
+      "maxWaterLevelCm": 137.9
     },
     {
       "index": 36,
-      "time": "2026-12-27T09:00:00Z",
+      "time": "2026-12-27T14:00:00Z",
       "directory": "036",
       "tileTemplate": "036/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 62.1
+      "maxWaterLevelCm": 206.0
     },
     {
       "index": 37,
-      "time": "2026-12-27T10:00:00Z",
+      "time": "2026-12-27T15:00:00Z",
       "directory": "037",
       "tileTemplate": "037/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 52.0
+      "maxWaterLevelCm": 249.6
     },
     {
       "index": 38,
-      "time": "2026-12-27T11:00:00Z",
+      "time": "2026-12-27T16:00:00Z",
       "directory": "038",
       "tileTemplate": "038/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 51.3
+      "maxWaterLevelCm": 240.3
     },
     {
       "index": 39,
-      "time": "2026-12-27T12:00:00Z",
+      "time": "2026-12-27T17:00:00Z",
       "directory": "039",
       "tileTemplate": "039/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 50.2
+      "maxWaterLevelCm": 210.6
     },
     {
       "index": 40,
-      "time": "2026-12-27T13:00:00Z",
+      "time": "2026-12-27T18:00:00Z",
       "directory": "040",
       "tileTemplate": "040/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 129.0
+      "maxWaterLevelCm": 166.4
     },
     {
       "index": 41,
-      "time": "2026-12-27T14:00:00Z",
+      "time": "2026-12-27T19:00:00Z",
       "directory": "041",
       "tileTemplate": "041/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 199.1
+      "maxWaterLevelCm": 131.6
     },
     {
       "index": 42,
-      "time": "2026-12-27T15:00:00Z",
+      "time": "2026-12-27T20:00:00Z",
       "directory": "042",
       "tileTemplate": "042/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 245.9
+      "maxWaterLevelCm": 100.9
     },
     {
       "index": 43,
-      "time": "2026-12-27T16:00:00Z",
+      "time": "2026-12-27T21:00:00Z",
       "directory": "043",
       "tileTemplate": "043/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 239.6
+      "maxWaterLevelCm": 74.6
     },
     {
       "index": 44,
-      "time": "2026-12-27T17:00:00Z",
+      "time": "2026-12-27T22:00:00Z",
       "directory": "044",
       "tileTemplate": "044/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 208.2
+      "maxWaterLevelCm": 65.4
     },
     {
       "index": 45,
-      "time": "2026-12-27T18:00:00Z",
+      "time": "2026-12-27T23:00:00Z",
       "directory": "045",
       "tileTemplate": "045/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 164.5
+      "maxWaterLevelCm": 66.1
     },
     {
       "index": 46,
-      "time": "2026-12-27T19:00:00Z",
+      "time": "2026-12-28T00:00:00Z",
       "directory": "046",
       "tileTemplate": "046/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 129.1
+      "maxWaterLevelCm": 68.1
     },
     {
       "index": 47,
-      "time": "2026-12-27T20:00:00Z",
+      "time": "2026-12-28T01:00:00Z",
       "directory": "047",
       "tileTemplate": "047/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 98.8
+      "maxWaterLevelCm": 161.4
     },
     {
       "index": 48,
-      "time": "2026-12-27T21:00:00Z",
+      "time": "2026-12-28T02:00:00Z",
       "directory": "048",
       "tileTemplate": "048/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 75.4
+      "maxWaterLevelCm": 257.3
     },
     {
       "index": 49,
-      "time": "2026-12-27T22:00:00Z",
+      "time": "2026-12-28T03:00:00Z",
       "directory": "049",
       "tileTemplate": "049/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 72.8
+      "maxWaterLevelCm": 312.8
     },
     {
       "index": 50,
-      "time": "2026-12-27T23:00:00Z",
+      "time": "2026-12-28T04:00:00Z",
       "directory": "050",
       "tileTemplate": "050/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 74.2
+      "maxWaterLevelCm": 296.6
     },
     {
       "index": 51,
-      "time": "2026-12-28T00:00:00Z",
+      "time": "2026-12-28T05:00:00Z",
       "directory": "051",
       "tileTemplate": "051/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 75.2
+      "maxWaterLevelCm": 253.5
     },
     {
       "index": 52,
-      "time": "2026-12-28T01:00:00Z",
+      "time": "2026-12-28T06:00:00Z",
       "directory": "052",
       "tileTemplate": "052/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 164.2
+      "maxWaterLevelCm": 209.5
     },
     {
       "index": 53,
-      "time": "2026-12-28T02:00:00Z",
+      "time": "2026-12-28T07:00:00Z",
       "directory": "053",
       "tileTemplate": "053/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 253.6
+      "maxWaterLevelCm": 170.6
     },
     {
       "index": 54,
-      "time": "2026-12-28T03:00:00Z",
+      "time": "2026-12-28T08:00:00Z",
       "directory": "054",
       "tileTemplate": "054/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 305.2
+      "maxWaterLevelCm": 137.2
     },
     {
       "index": 55,
-      "time": "2026-12-28T04:00:00Z",
+      "time": "2026-12-28T09:00:00Z",
       "directory": "055",
       "tileTemplate": "055/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 291.9
+      "maxWaterLevelCm": 108.6
     },
     {
       "index": 56,
-      "time": "2026-12-28T05:00:00Z",
+      "time": "2026-12-28T10:00:00Z",
       "directory": "056",
       "tileTemplate": "056/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 250.8
+      "maxWaterLevelCm": 88.1
     },
     {
       "index": 57,
-      "time": "2026-12-28T06:00:00Z",
+      "time": "2026-12-28T11:00:00Z",
       "directory": "057",
       "tileTemplate": "057/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 210.2
+      "maxWaterLevelCm": 79.9
     },
     {
       "index": 58,
-      "time": "2026-12-28T07:00:00Z",
+      "time": "2026-12-28T12:00:00Z",
       "directory": "058",
       "tileTemplate": "058/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 170.7
+      "maxWaterLevelCm": 82.0
     },
     {
       "index": 59,
-      "time": "2026-12-28T08:00:00Z",
+      "time": "2026-12-28T13:00:00Z",
       "directory": "059",
       "tileTemplate": "059/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 137.6
+      "maxWaterLevelCm": 103.8
     },
     {
       "index": 60,
-      "time": "2026-12-28T09:00:00Z",
+      "time": "2026-12-28T14:00:00Z",
       "directory": "060",
       "tileTemplate": "060/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 109.3
+      "maxWaterLevelCm": 186.4
     },
     {
       "index": 61,
-      "time": "2026-12-28T10:00:00Z",
+      "time": "2026-12-28T15:00:00Z",
       "directory": "061",
       "tileTemplate": "061/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 88.9
+      "maxWaterLevelCm": 256.3
     },
     {
       "index": 62,
-      "time": "2026-12-28T11:00:00Z",
+      "time": "2026-12-28T16:00:00Z",
       "directory": "062",
       "tileTemplate": "062/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 79.6
+      "maxWaterLevelCm": 288.9
     },
     {
       "index": 63,
-      "time": "2026-12-28T12:00:00Z",
+      "time": "2026-12-28T17:00:00Z",
       "directory": "063",
       "tileTemplate": "063/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 79.6
+      "maxWaterLevelCm": 266.7
     },
     {
       "index": 64,
-      "time": "2026-12-28T13:00:00Z",
+      "time": "2026-12-28T18:00:00Z",
       "directory": "064",
       "tileTemplate": "064/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 101.7
+      "maxWaterLevelCm": 239.7
     },
     {
       "index": 65,
-      "time": "2026-12-28T14:00:00Z",
+      "time": "2026-12-28T19:00:00Z",
       "directory": "065",
       "tileTemplate": "065/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 184.6
+      "maxWaterLevelCm": 194.3
     },
     {
       "index": 66,
-      "time": "2026-12-28T15:00:00Z",
+      "time": "2026-12-28T20:00:00Z",
       "directory": "066",
       "tileTemplate": "066/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 255.5
+      "maxWaterLevelCm": 160.1
     },
     {
       "index": 67,
-      "time": "2026-12-28T16:00:00Z",
+      "time": "2026-12-28T21:00:00Z",
       "directory": "067",
       "tileTemplate": "067/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 290.5
+      "maxWaterLevelCm": 129.7
     },
     {
       "index": 68,
-      "time": "2026-12-28T17:00:00Z",
+      "time": "2026-12-28T22:00:00Z",
       "directory": "068",
       "tileTemplate": "068/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 270.1
+      "maxWaterLevelCm": 107.7
     },
     {
       "index": 69,
-      "time": "2026-12-28T18:00:00Z",
+      "time": "2026-12-28T23:00:00Z",
       "directory": "069",
       "tileTemplate": "069/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 242.5
+      "maxWaterLevelCm": 99.2
     },
     {
       "index": 70,
-      "time": "2026-12-28T19:00:00Z",
+      "time": "2026-12-29T00:00:00Z",
       "directory": "070",
       "tileTemplate": "070/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 196.9
+      "maxWaterLevelCm": 97.3
     },
     {
       "index": 71,
-      "time": "2026-12-28T20:00:00Z",
+      "time": "2026-12-29T01:00:00Z",
       "directory": "071",
       "tileTemplate": "071/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 162.4
+      "maxWaterLevelCm": 112.0
     },
     {
       "index": 72,
-      "time": "2026-12-28T21:00:00Z",
+      "time": "2026-12-29T02:00:00Z",
       "directory": "072",
       "tileTemplate": "072/9/{x}/{y}.webp",
       "idwPixels": 2185626,
       "nsbsFallbackPixels": 431744,
-      "maxWaterLevelCm": 131.8
+      "maxWaterLevelCm": 200.9
     }
   ]
 }
